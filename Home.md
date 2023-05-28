@@ -68,4 +68,5 @@
 
 * 출제자는 생성한 게임을 기업 로고, 고유 색상 등을 포함해 커스텀할 수 있습니다.
 * 이벤트 url, 경품 등록이 가능합니다.
+
 ![커스텀.gif](https://github.com/GotchaAIGame/Gotcha/blob/master/assets/%EC%BB%A4%EC%8A%A4%ED%85%80.gif)
